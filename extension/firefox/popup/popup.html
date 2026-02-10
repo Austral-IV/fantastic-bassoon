@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vinegar List</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <h1>Vinegar List</h1>
+          <p>Ethical shopping nudges.</p>
+        </div>
+        <label class="theme-toggle">
+          <span>Dark</span>
+          <input id="theme-toggle" type="checkbox" />
+        </label>
+      </header>
+
+      <section class="panel">
+        <h2>Quick actions</h2>
+        <div class="quick-row">
+          <select id="quick-company-select" aria-label="Choose corporation"></select>
+          <button id="quick-block-btn" type="button">Vinegar</button>
+          <button id="quick-unblock-btn" type="button" class="btn-muted">Unvinegar</button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Blocked corporations</h2>
+        <ul id="company-list"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>Custom rule</h2>
+        <form id="custom-rule-form">
+          <label>Label
+            <input id="custom-label" type="text" placeholder="Example: MegaCorp" />
+          </label>
+          <label>Domain/keyword
+            <input id="custom-domain" type="text" required placeholder="megacorp.com" />
+          </label>
+          <button type="submit">Add rule</button>
+        </form>
+        <ul id="custom-rule-list"></ul>
+      </section>
+
+      <section class="panel panel-subtle">
+        <h2>Data transparency</h2>
+        <p id="data-source-text" class="small-text"></p>
+        <a id="data-source-link" href="#" target="_blank" rel="noopener noreferrer">View source query</a>
+      </section>
+
+      <section class="panel panel-subtle">
+        <h2>Support this project</h2>
+        <a href="https://www.buymeacoffee.com/your-handle" target="_blank" rel="noopener noreferrer">Buy me a coffee ☕ (no seriously, this will probably go into coffee)</a>
+        <a href="https://www.patreon.com/your-handle" target="_blank" rel="noopener noreferrer">Or support on Patreon</a>
+      </section>
+
+      <p id="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="../common/data.js"></script>
+    <script src="../common/storage.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "vinegar-list-extension",
+  "private": true,
+  "version": "0.2.0",
+  "scripts": {
+    "sync:companies": "node tools/update-corporate-data.mjs"
+  }
+}
