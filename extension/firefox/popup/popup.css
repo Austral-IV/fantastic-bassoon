@@ -1,0 +1,123 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1220;
+  --bg-soft: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --line: #1f2937;
+  --accent: #f97316;
+  --accent-2: #fb923c;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --bg-soft: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --line: #e2e8f0;
+  --accent: #ea580c;
+  --accent-2: #f97316;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: radial-gradient(circle at top left, #1e293b, var(--bg));
+  color: var(--text);
+}
+
+:root[data-theme="light"] body {
+  background: radial-gradient(circle at top left, #f1f5f9, var(--bg));
+}
+
+.app-shell {
+  width: 380px;
+  max-height: 650px;
+  overflow: auto;
+  padding: 14px;
+}
+
+.app-header { display: flex; justify-content: space-between; align-items: start; margin-bottom: 12px; }
+h1 { margin: 0; font-size: 22px; }
+h2 { margin: 0 0 10px; font-size: 15px; }
+p { margin: 0; }
+
+.app-header p { margin-top: 4px; font-size: 12px; color: var(--muted); }
+.theme-toggle { display: inline-flex; gap: 6px; align-items: center; font-size: 12px; color: var(--muted); }
+
+.panel {
+  background: color-mix(in oklab, var(--bg-soft), transparent 4%);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.panel-subtle a {
+  display: block;
+  margin-top: 8px;
+  color: #93c5fd;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+:root[data-theme="light"] .panel-subtle a { color: #1d4ed8; }
+
+.small-text {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.quick-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+}
+
+select,
+input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+input[type="text"] { margin-top: 4px; }
+
+ul { list-style: none; padding: 0; margin: 0; }
+li {
+  margin-bottom: 8px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: color-mix(in oklab, var(--bg-soft), transparent 12%);
+}
+label { display: block; font-size: 13px; margin-bottom: 8px; }
+
+button {
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #fff;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-muted { background: #475569; }
+.rule-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.rule-row button { background: #475569; }
+
+.company-hint {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+#status { min-height: 18px; color: #34d399; font-size: 12px; }

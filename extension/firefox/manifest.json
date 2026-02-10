@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Vinegar List",
+  "description": "Block selected retailers/companies and show warnings with alternatives.",
+  "version": "0.1.0",
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Vinegar List",
+    "default_popup": "popup/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["common/data.js", "common/storage.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "vinegar-list@example.com",
+      "strict_min_version": "109.0"
+    }
+  }
+}
